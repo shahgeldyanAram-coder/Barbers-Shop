@@ -1,43 +1,40 @@
-export const services = [
-    {
-        name: "Haircut",
-        price: "$25",
-        duration: "30 min",
-        description: "Professional haircut.",
-        icon: "💇‍♂️"
-    },
-    {
-        name: "Beard Trim",
-        price: "$15", duration: "20 min",
-        description: "Shape and style your beard.",
 
-        icon: "🧔"
+export const fakeServices = [
+    {
+        "category": "Haircut",
+        "services": [
+            "Classic Haircut",
+            "Fade Haircut",
+            "Kids Haircut"
+        ]
     },
     {
-        name: "Hair Coloring",
-        price: "$40",
-        duration: "1 hr",
-        description: "Premium hair coloring.", icon: "🎨"
+        "category": "Beard & Shave",
+        "services": [
+            "Beard Trim",
+            "Hot Towel Shave",
+            "Beard Styling"
+        ]
     },
     {
-        name: "Facial Treatment",
-        price: "$30",
-        duration: "45 min",
-        description: "Rejuvenating facial treatment.",
-        icon: "🧴"
+        "category": "Hair Treatment",
+        "services": [
+            "Hair Wash & Scalp Massage",
+            "Hair Coloring"
+        ]
     },
     {
-        name: "Massage",
-        price: "$50",
-        duration: "1 hr",
-        description: "Relaxing full-body massage.",
-        icon: "💆‍♀️"
-    },
-    {
-        name: "Manicure",
-        price: "$20",
-        duration: "30 min",
-        description: "Professional manicure.",
-        icon: "💅"
+        "category": "Extras",
+        "services": [
+            "Facial Treatment",
+            "Eyebrow Shaping"
+        ]
     }
+]
+
+export const serviceCatgories = [
+    'Haircut',
+    'Beard & Shave',
+    'Hair Treatment',
+    'Extras'
 ];
